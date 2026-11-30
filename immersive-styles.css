@@ -1,0 +1,309 @@
+
+/* =========================================
+   GT08 — Immersive Cookbook Version 2
+   ========================================= */
+
+.recipe-page.immersive {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* CINEMATIC RECIPE COVER */
+
+.immersive .recipe-hero {
+  position: relative;
+  height: clamp(320px, 55vh, 580px);
+  margin: 10px 0 25px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--forest);
+}
+
+.immersive .recipe-hero p,
+.immersive .recipe-hero figure {
+  margin: 0;
+  height: 100%;
+}
+
+.immersive .recipe-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.immersive .recipe-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 25%,
+    rgba(20, 30, 20, 0.8)
+  );
+  pointer-events: none;
+}
+
+.immersive-cover-title {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+  right: 35px;
+  z-index: 2;
+  color: white;
+  text-align: left;
+}
+
+.immersive-cover-title h1 {
+  color: white;
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin: 0;
+  border: none;
+}
+
+.immersive-cover-title span {
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+/* COMPACT SECTION NAVIGATION */
+
+.immersive .recipe-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  margin: 20px 0;
+  background: var(--paper);
+  border: 1px solid #DDD4C4;
+  border-radius: 18px;
+  overflow-x: auto;
+}
+
+.immersive .recipe-action {
+  flex: 1 0 95px;
+  min-height: 75px;
+  padding: 10px;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.immersive .recipe-action-icon {
+  font-size: 1.5rem;
+}
+
+.immersive .recipe-action.active {
+  background: var(--olive);
+  color: white;
+  transform: none;
+}
+
+.immersive .recipe-action:hover {
+  transform: none;
+}
+
+/* INTERACTIVE READING AREA */
+
+.immersive-stage {
+  position: relative;
+  min-height: 280px;
+  margin: 20px 0;
+}
+
+.immersive .recipe-panel {
+  background: var(--paper);
+  border: none;
+  border-radius: 20px;
+  padding: clamp(20px, 4vw, 45px);
+  margin: 0;
+  box-shadow: 0 8px 30px rgba(48, 59, 48, 0.07);
+  animation: immersive-enter 0.45s ease both;
+}
+
+.immersive .recipe-panel h2 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  margin-bottom: 25px;
+  border-bottom: 1px solid #DDD4C4;
+  padding-bottom: 15px;
+}
+
+@keyframes immersive-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* INGREDIENT GALLERY */
+
+.immersive .ingredient-grid {
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(150px, 1fr)
+  );
+  gap: 20px;
+}
+
+.immersive .ingredient-card {
+  background: #F5EFE3;
+  border: none;
+  border-radius: 18px;
+  padding: 20px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.immersive .ingredient-card img {
+  height: 135px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.immersive .ingredient-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(48, 59, 48, 0.12);
+}
+
+.immersive .ingredient-card:hover img {
+  transform: scale(1.06);
+}
+
+/* SECTION PROGRESS */
+
+.immersive-progress {
+  height: 4px;
+  background: #DDD4C4;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.immersive-progress-fill {
+  height: 100%;
+  background: var(--terracotta);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* PREVIOUS AND NEXT SECTION CONTROLS */
+
+.immersive-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0 35px;
+}
+
+.immersive-arrow {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--olive);
+  color: white;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.immersive-arrow:hover {
+  transform: scale(1.08);
+}
+
+.immersive-arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+  transform: none;
+}
+
+.immersive-counter {
+  color: var(--olive);
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+}
+
+/* GLOSSARY WINDOWS */
+
+.glossary-dialog {
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+  border-radius: 22px;
+}
+
+.glossary-dialog[open] {
+  animation: immersive-enter 0.3s ease both;
+}
+
+.glossary-button {
+  padding: 15px 25px;
+  transition: transform 0.2s ease;
+}
+
+.glossary-button:hover {
+  transform: translateY(-3px);
+}
+
+/* MOBILE EXPERIENCE */
+
+@media (max-width: 768px) {
+
+  .immersive .recipe-hero {
+    height: 340px;
+    border-radius: 16px;
+  }
+
+  .immersive-cover-title {
+    bottom: 22px;
+    left: 22px;
+    right: 22px;
+  }
+
+  .immersive .recipe-actions {
+    justify-content: flex-start;
+  }
+
+  .immersive .recipe-action {
+    flex-basis: 90px;
+  }
+
+  .immersive .ingredient-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .immersive .ingredient-card {
+    padding: 12px;
+  }
+
+  .immersive .ingredient-card img {
+    height: 100px;
+  }
+
+  .immersive .recipe-panel {
+    padding: 20px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .immersive *,
+  .glossary-dialog {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
