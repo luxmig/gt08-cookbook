@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Moqueca de siri – GT08</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">GT08</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../introduction.html"> 
+<span class="menu-text">Introduction</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-recipes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Recipes</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-recipes">    
+        <li>
+    <a class="dropdown-item" href="../recipes/bourguignon.html">
+ <span class="dropdown-text">Le bœuf bourguignon végétarien</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/empanadas.html">
+ <span class="dropdown-text">Empanaditas de copetin</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/tapenade.html">
+ <span class="dropdown-text">Tapenade d’olives vertes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/pasta.html">
+ <span class="dropdown-text">Pasta alla Norma</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/moqueca.html">
+ <span class="dropdown-text">Moqueca de siri</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/cari.html">
+ <span class="dropdown-text">Cari ourite</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/galette.html">
+ <span class="dropdown-text">Galette crioula com coco e awara, a sobremesa do carnaval da Guiana Francesa.</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/tiramisu.html">
+ <span class="dropdown-text">Tiramisù</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/puff_puff.html">
+ <span class="dropdown-text">Le Puff-puff nigérian</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/brigadeiro.html">
+ <span class="dropdown-text">O BRIGADEIRO TRADICIONAL E O AQUECIMENTO GLOBAL - LIANE</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../recipes/umbu.html">
+ <span class="dropdown-text">O DOCE DE UMBU E A CRISE CLIMÁTICA - LIANE</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../conclusion.html"> 
+<span class="menu-text">Conclusion</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Moqueca de siri</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../images/word/image28.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../images/word/image28.jpg" style="width:6.26772in;height:5.31944in"></a></p>
+<p><em>Foto: Marcelo Melo - Moqueca de siri Ⓡ receiteria.com.br</em></p>
+<p>A <em>moqueca</em> de <em>siri</em> é um prato tradicional, saboroso e muito popular na culinária brasileira. O <em>siri</em> é um crustáceo encontrado ao longo de toda a costa, de norte a sul do Brasil, habitando águas <em>salobras</em> como o mar, as praias, os estuários, os <em>manguezais</em>, as lagunas e desembocaduras de rios.</p>
+<p><strong>Ingredientes (para 6 porções):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 61%">
+<col style="width: 12%">
+<col style="width: 24%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><img src="../images/word/image16.png" style="width:0.65808in;height:0.65808in"> a</td>
+<td>lho 4</td>
+<td style="text-align: center;">dentes: 12 gramas</td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image2.png" style="width:0.75229in;height:0.75229in"> a</td>
+<td>zeite 3</td>
+<td style="text-align: center;">00 ml</td>
+</tr>
+<tr class="odd">
+<td><img src="../images/word/image67.png" style="width:0.69271in;height:0.49849in"> c</td>
+<td>arne de siri 3</td>
+<td style="text-align: center;">00 gramas</td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image33.png" style="width:0.67234in;height:0.67234in"> p</td>
+<td>imentão vermelho 1</td>
+<td style="text-align: center;">/2</td>
+</tr>
+<tr class="odd">
+<td><img src="../images/word/image35.png" style="width:0.6728in;height:0.6728in"> p</td>
+<td>imentão amarelo 1</td>
+<td style="text-align: center;">/2</td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image25.png" style="width:0.60034in;height:0.60034in"> t</td>
+<td>omate 1</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td><img src="../images/word/image27.png" style="width:0.61979in;height:0.61979in"> c</td>
+<td>ebola 1</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image57.png" style="width:0.83333in;height:0.72917in"> s</td>
+<td>al 7</td>
+<td style="text-align: center;">gramas</td>
+</tr>
+<tr class="odd">
+<td><img src="../images/word/image4.png" style="width:0.55729in;height:0.55729in"> s</td>
+<td>uco de limão 3</td>
+<td style="text-align: center;">0 ml</td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image30.png" style="width:0.83333in;height:0.63542in"> l</td>
+<td>eite de coco 3</td>
+<td style="text-align: center;">00 ml</td>
+</tr>
+<tr class="odd">
+<td><img src="../images/word/image11.png" style="width:0.83333in;height:0.52083in"> c</td>
+<td>oentro 3</td>
+<td style="text-align: center;">0 gramas</td>
+</tr>
+<tr class="even">
+<td><img src="../images/word/image55.png" style="width:0.78914in;height:1.00521in"> a</td>
+<td>zeite de <em>dendê</em> 7</td>
+<td style="text-align: center;">0 ml</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Preparo:</strong></p>
+<ol type="1">
+<li><p>Corte os pimentões, o tomate e a cebola em rodelas. <em>Pique</em> o alho e o coentro e retire as <em>sementes</em> do tomate e dos pimentões.</p></li>
+<li><p>Em uma panela, <em>refogue</em> o alho com um fio de azeite (de oliva) por 2 minutos, até dourar levemente.</p></li>
+<li><p>Adicione o sal, os pimentões, a carne de siri, o tomate e a cebola e misture delicadamente.</p></li>
+<li><p>Depois, acrescente o restante do azeite e o suco de limão até que tudo se incorpore.</p></li>
+<li><p>Cozinhe por 5 minutos, até levantar <em>fervura</em> e adicione o leite de coco e o coentro.</p></li>
+<li><p>Abaixe o fogo e cozinhe com a <em>panela</em> <em>tampada</em> por 15 minutos.</p></li>
+<li><p>Por fim, acrescente o azeite de dendê e cozinhe por mais 3 minutos após a fervura.</p></li>
+<li><p>Sirva a moqueca <em>quente</em> com o acompanhamento de sua preferência.</p></li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 38%">
+<col style="width: 24%">
+<col style="width: 16%">
+<col style="width: 20%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Português</strong></td>
+<td style="text-align: left;"><strong>Español</strong></td>
+<td style="text-align: left;"><strong>Italiano</strong></td>
+<td style="text-align: left;"><strong>Français</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">moqueca: tradicional guisado de peixe ou frutos do mar</td>
+<td style="text-align: left;">cazuela marinera, guiso de pescado</td>
+<td style="text-align: left;">stufato di pesce</td>
+<td style="text-align: left;">ragoût de poisson</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">salobras</td>
+<td style="text-align: left;">salobres</td>
+<td style="text-align: left;">salmastre (o salate)</td>
+<td style="text-align: left;">salines</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">manguezais</td>
+<td style="text-align: left;">manglares</td>
+<td style="text-align: left;">mangrovie</td>
+<td style="text-align: left;">mangroves</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">limão</td>
+<td style="text-align: left;">limón</td>
+<td style="text-align: left;">limone</td>
+<td style="text-align: left;">citron</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">coentro</td>
+<td style="text-align: left;">cilantro</td>
+<td style="text-align: left;">coriandolo</td>
+<td style="text-align: left;">coriandre</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">azeite de dendê (fruto)</td>
+<td style="text-align: left;">aceite de palma dendê</td>
+<td style="text-align: left;">olio di palma dendê</td>
+<td style="text-align: left;">huile de palme dendê</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">pique (picar)</td>
+<td style="text-align: left;">picar</td>
+<td style="text-align: left;">tritare</td>
+<td style="text-align: left;">émincer</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">sementes</td>
+<td style="text-align: left;">semillas</td>
+<td style="text-align: left;">semi</td>
+<td style="text-align: left;">graines; pépins</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">refogar</td>
+<td style="text-align: left;">rehogar, sofreír</td>
+<td style="text-align: left;">soffriggere</td>
+<td style="text-align: left;">faire revenir</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">fervura</td>
+<td style="text-align: left;">ebullición</td>
+<td style="text-align: left;">bollitura</td>
+<td style="text-align: left;">ébullition</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">panela tampada</td>
+<td style="text-align: left;">olla tapada</td>
+<td style="text-align: left;">pentola con coperchio</td>
+<td style="text-align: left;">casserole avec le couvercle</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">quente</td>
+<td style="text-align: left;">caliente</td>
+<td style="text-align: left;">calda</td>
+<td style="text-align: left;">chaude</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Porque está em risco?</strong></p>
+<p><a href="../images/word/image60.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../images/word/image60.png" style="width:3.32813in;height:2.69753in"></a></p>
+<p><em>Siri-azul (Callinectes sapidus). Foto: Ciência em Foco (<span class="citation" data-cites="cienciaemfoco_ofc">@cienciaemfoco_ofc</span>)</em></p>
+<p><strong>Siri</strong> - Crustáceo presente em todo o litoral brasileiro e em manguezais, é um animal onívoro que se alimenta de pequenos peixes, moluscos, vermes, algas e restos de matéria orgânica. O siri ajuda a manter o equilíbrio dos ecossistemas costeiros. A palavra <em>siri</em> vem da língua indígena tupi-guarani e significa “correr, deslizar ou recuar". A cor das <em>garras</em> e o formato do abdômen diferenciam os siris machos das fêmeas. Além do formato, o que diferencia o siri dentre os <em>caranguejos</em> é que seu último par de patas têm a forma de nadadeiras: o siri nada muito bem. A comercialização da carne de siri é um importante recurso para muitas famílias que vivem da pesca artesanal. Um estudo sobre o impacto do aumento da temperatura da água a 31,4°C indicou uma maior agressividade intra espécie e interespécies entre siris (Cirillo, 2024). Malgrado a resistência geral a oscilações de salinidade e de temperaturas, os diversos siris nativos do Brasil - como o siri-açú (<em>Callinectes danae</em>) e o siri-azul <em>(Callinectes sapidus)</em>, podem ser ameaçado por uma espécie invasora competitiva, o siri <em>Charybdis hellerii,</em> apelidado siri-capeta, proveniente dos oceanos Pacífico e Índico. Risco de desequilíbrio ecológico e de perda de biodiversidade local, este siri invasor apareceu no Brasil depois de 1990. Ele possui quelas (garras) maiores que várias espécies nativas, competindo por alimentação. Os pescadores estimam que sua carne não tem gosto bom, além de ser proporcionalmente menor. A instabilidade e o aumento do nível das marés têm impactado de forma geral a pesca de caranguejos no Brasil e estudos demonstraram que as fêmeas do caranguejo-chama-marés são mais sensíveis ao aumento da temperatura das águas.<img src="../images/word/image73.png" style="width:2.40625in;height:2.40625in"></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 22%">
+<col style="width: 21%">
+<col style="width: 27%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Português</strong></td>
+<td style="text-align: left;"><strong>Español</strong></td>
+<td style="text-align: left;"><strong>Italiano</strong></td>
+<td style="text-align: left;"><strong>Français</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">garras, <em>quelas</em></td>
+<td style="text-align: left;">garras</td>
+<td style="text-align: left;">chele</td>
+<td style="text-align: left;">pinces</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">caranguejo</td>
+<td style="text-align: left;">cangrejo</td>
+<td style="text-align: left;">granchio</td>
+<td style="text-align: left;">crabe</td>
+</tr>
+</tbody>
+</table>
+<p><strong>O que está em risco?</strong></p>
+<p><a href="../images/word/image13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../images/word/image13.png" style="width:3.25in;height:4.16667in"></a></p>
+<p><strong>Dendê -</strong> O dendê é o fruto de uma palmeira africana (dendezeiro) introduzido no Brasil no século XVI, do qual se obtém diversos óleos. O azeite de dendê é extraído da polpa do fruto prensado. 90% da produção brasileira de dendê é realizada na região amazônica. Segundo o geógrafo Gabriel Palucci, a perda de gelo mais rápida do planeta está na Cordilheira de Apolobamba (Perú), onde situa-se a nascente do Rio Madeira, um dos principais afluentes do Rio Amazonas. O rápido <em>derretimento</em> desta cordilheira, o avanço do <em>garimpo</em> (com detritos como o mercúrio, que se espalha por quilômetros) e o <em>desmatamento</em> provocam a intensificação dos extremos climáticos na Amazônia. Segundo o oceanógrafo Ronaldo Christofoletti, o <em>degelo</em> global aumenta as <em>frentes frias</em> que chegam ao Brasil, a umidade e o calor, provocando chuvas mais intensas em certas regiões, e secas mais prolongadas em outras, o que impacta diretamente as produções agrícolas no país. As <em>secas</em> provocam estresse hídrico para diversas espécies, como a palmeira de dendê, reduzem o tamanho de seus cachos - isto é, a quantidade de frutos, diminuindo a produtividade do óleo. Por outro lado, o dendezeiro exige <em>chuvas</em> abundantes e bem distribuídas.</p>
+<p>Dependendo de como é plantado, a produção de dendê pode influenciar negativamente as mudanças climáticas. A monocultura de dendê pelo agronegócio tem sido um dos fatores de desmatamento na região amazônica, além de gerar casos de violência contra populações locais. Povos indígenas e comunidades <em>quilombolas</em> acusam grandes empresas produtoras de óleo de palma e biocombustíveis de <em>grilagem</em>, ocupação irregular ou plantio próximo e dentro de territórios indígenas e de áreas públicas, além da poluição e degradação ambiental que prejudicam a segurança alimentar das populações. Contudo, alternativas de cultivo são possíveis e recomendadas. Segundo estudo longitudinal (Embrapa, 2021), o dendê cultivado em sistemas agroflorestais (SAFs) apresentam melhor viabilidade financeira e benefícios <em>socioambientais</em>: maior biodiversidade e qualidade do solo, redução da temperatura local em até 5ºC, produção contínua e crescente ao longo dos anos e baixa incidência de problemas nutricionais, <em>pragas</em> ou <em>doenças</em>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 22%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Português</strong></td>
+<td><strong>Español</strong></td>
+<td><strong>Italiano</strong></td>
+<td><strong>Français</strong></td>
+</tr>
+<tr class="even">
+<td>derretimento, degelo</td>
+<td>deshielo</td>
+<td>scioglimento</td>
+<td>fonte</td>
+</tr>
+<tr class="odd">
+<td>garimpo</td>
+<td>minería informal</td>
+<td>estrazione mineraria illegale</td>
+<td>mineration informelle</td>
+</tr>
+<tr class="even">
+<td>desmatamento</td>
+<td>deforestación</td>
+<td><p>deforestazione,</p>
+<p>disboscamento</p></td>
+<td>déforestation, déboisement</td>
+</tr>
+<tr class="odd">
+<td>frente fria</td>
+<td>frente frío</td>
+<td>fronte freddo/ondata di freddo</td>
+<td>front froid</td>
+</tr>
+<tr class="even">
+<td>secas</td>
+<td>sequía</td>
+<td>siccità</td>
+<td>sécheresse</td>
+</tr>
+<tr class="odd">
+<td>chuvas</td>
+<td>lluvias</td>
+<td>piogge</td>
+<td>pluies</td>
+</tr>
+<tr class="even">
+<td>quilombolas</td>
+<td>antiguo refugio de esclavizados</td>
+<td>antico rifugio di schiavizzati</td>
+<td>ancien refuge d’esclavisés</td>
+</tr>
+<tr class="odd">
+<td>grilagem</td>
+<td>ocupación y apropriación ilegal de tierra</td>
+<td>accaparramento di terre</td>
+<td>accaparement de terres</td>
+</tr>
+<tr class="even">
+<td>socioambientais</td>
+<td>socioambientales</td>
+<td>socioambientali</td>
+<td>socio-environnementaux</td>
+</tr>
+<tr class="odd">
+<td>pragas ou doenças</td>
+<td>plagas o enfermedades</td>
+<td>parassiti o malattie</td>
+<td>fléaux ou maladies</td>
+</tr>
+</tbody>
+</table>
+<p>Fontes:</p>
+<p><a href="https://www.receiteria.com.br/receita/moqueca-de-siri/"><u>https://www.receiteria.com.br/receita/moqueca-de-siri/</u></a> <a href="https://www.receiteria.com.br/wp-content/uploads/moqueca-de-siri-00.jpg"><u>https://www.receiteria.com.br/wp-content/uploads/moqueca-de-siri-00.jpg</u></a></p>
+<p><a href="https://www.instagram.com/p/DbPTFDnlZYX/?img_index=1"><u>https://www.instagram.com/p/DbPTFDnlZYX/?img_index=1</u></a></p>
+<p><a href="https://oqqbuiquetem.com.br/dicionario-de-portugues-para-tupi/"><u>https://oqqbuiquetem.com.br/dicionario-de-portugues-para-tupi/</u></a></p>
+<p><a href="https://kiansheik.io/nhe-enga/?query=siri"><u>https://kiansheik.io/nhe-enga/?query=siri</u></a></p>
+<p>/<a href="http://www.youtube.com/watch?v=KiK02f_Bi_I"><u>www.youtube.com/watch?v=KiK02f_Bi_I</u></a></p>
+<p><a href="https://repositorio.unesp.br/entities/publication/71adc499-7c4f-4795-98bb-b25cda041237"><u>https://repositorio.unesp.br/entities/publication/71adc499-7c4f-4795-98bb-b25cda041237</u></a></p>
+<p><a href="https://www.nexojornal.com.br/externo/2024/05/26/como-a-proliferacao-do-siri-capeta-afeta-o-litoral-brasileiro"><u>https://www.nexojornal.com.br/externo/2024/05/26/como-a-proliferacao-do-siri-capeta-afeta-o-litoral-brasileiro</u></a></p>
+<p><a href="https://www.instagram.com/p/DbPTFDnlZYX/?img_index=1"><u>https://www.instagram.com/p/DbPTFDnlZYX/?img_index=1</u></a></p>
+<p><a href="https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/manejo-de-especies-exoticas-invasoras/guias-e-materiais-orientadores/materias-diversos/relatorio_o-siri-capeta_uma_especie_exotica_invasora_presente_na_costa_do_brasil.pdf/@@download/file"><u>https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/manejo-de-especies-exoticas-invasoras/guias-e-materiais-orientadores/materias-diversos/relatorio_o-siri-capeta_uma_especie_exotica_invasora_presente_na_costa_do_brasil.pdf/@<span class="citation" data-cites="download/file">@download/file</span></u></a></p>
+<p><a href="https://www.facebook.com/photo?fbid=3964107630309544&amp;set=pcb.3964107790309528"><u>https://www.facebook.com/photo?fbid=3964107630309544&amp;set=pcb.3964107790309528</u></a> <a href="https://www.embrapa.br/web/hortalicas/busca-de-noticias/-/noticia/60140370/dende-em-sistemas-agroflorestais-e-produtivo-e-gera-servicos-ambientais"><u>https://www.embrapa.br/web/hortalicas/busca-de-noticias/-/noticia/60140370/dende-em-sistemas-agroflorestais-e-produtivo-e-gera-servicos-ambientais</u></a></p>
+<p><a href="https://comunica.ufu.br/noticias/2025/11/nascentes-em-risco-como-o-degelo-nos-andes-ameaca-amazonia"><u>https://comunica.ufu.br/noticias/2025/11/nascentes-em-risco-como-o-degelo-nos-andes-ameaca-amazonia</u></a></p>
+<p><a href="https://www.youtube.com/watch?v=8Pls5Ja01x4&amp;t=1s"><u>https://www.youtube.com/watch?v=8Pls5Ja01x4&amp;t=1s</u></a></p>
+<p><a href="https://www.portalcultura.com.br/pt-br/producao-de-dende-no-para-busca-equilibrio-sustentavel"><u>https://www.portalcultura.com.br/pt-br/producao-de-dende-no-para-busca-equilibrio-sustentavel</u></a></p>
+<p><a href="https://www.youtube.com/watch?v=0Uai5rQzM50"><u>https://www.youtube.com/watch?v=0Uai5rQzM50</u></a></p>
+<p><a href="https://www.scielo.br/j/asoc/a/3nmn5gDHLrwgQnPcffG6bnk/?lang=pt"><u>https://www.scielo.br/j/asoc/a/3nmn5gDHLrwgQnPcffG6bnk/?lang=pt</u></a></p>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
