@@ -84,6 +84,124 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+/* =========================================
+   GT08 — Mobile Layout Correction
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+  body:has(.experience) main.content {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px !important;
+    box-sizing: border-box;
+  }
+
+  .recipe-page.experience {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .experience .experience-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    grid-template-areas: none !important;
+    width: 100% !important;
+    gap: 18px !important;
+    margin: 12px 0 !important;
+  }
+
+  .experience .experience-sidebar {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 12px !important;
+    order: 0 !important;
+  }
+
+  .experience .experience-main {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+    order: 1 !important;
+  }
+
+  .experience .immersive-stage,
+  .experience .recipe-panel,
+  .experience .immersive-progress,
+  .experience .immersive-controls {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+  }
+
+  .experience .recipe-panel {
+    padding: 18px !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .experience .recipe-panel h2 {
+    font-size: 1.65rem !important;
+    word-break: normal !important;
+  }
+
+  .experience .recipe-hero {
+    width: 100% !important;
+    height: 210px !important;
+  }
+
+  .experience .recipe-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    overflow: visible !important;
+  }
+
+  .experience .recipe-action {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 10px 6px !important;
+    font-size: 0.85rem !important;
+    white-space: normal !important;
+    justify-content: center !important;
+  }
+
+  .experience .ingredient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .experience .ingredient-card {
+    min-width: 0 !important;
+    padding: 10px !important;
+  }
+
+  .glossary-dialog {
+    max-width: 94vw !important;
+    max-height: 85vh !important;
+    box-sizing: border-box;
+    overflow: auto !important;
+  }
+
+  .glossary-table-wrapper {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+  }
+
+  .recipe-navigation {
+    flex-wrap: wrap !important;
+  }
+
+}
 /* End of GT08 stylesheet */
 
 
@@ -136,43 +254,189 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
 
 }
 
-/* Consistent ingredient cards */
+/* GT08 — Polished ingredient cards */
 
 .experience .ingredient-grid {
-  gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(155px, 1fr)
+  );
+  gap: 18px;
   align-items: stretch;
+  margin: 24px 0;
 }
 
 .experience .ingredient-card {
-  padding: 16px;
+  background: #FFFCF5;
+  border: 1px solid #E4DCCD;
+  border-radius: 16px;
+  padding: 18px;
   min-width: 0;
   box-sizing: border-box;
+  box-shadow: 0 4px 14px rgba(48,59,48,.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: flex-start;
+  transition: transform .2s ease,
+              box-shadow .2s ease;
 }
 
 .experience .ingredient-card img {
-  width: 100%;
-  height: 115px;
+  display: block;
+  width: 100% !important;
+  height: 125px !important;
   object-fit: contain;
-  margin-bottom: 12px;
+  margin: 0 auto 12px;
+  mix-blend-mode: multiply;
 }
 
 .experience .ingredient-card p {
-  margin-bottom: 0;
+  margin: 8px 0 0;
   text-align: center;
+  font-size: .95rem;
+  line-height: 1.5;
 }
 
-/* Compact mobile ingredient cards */
+.experience .ingredient-card figure,
+.experience .ingredient-card .quarto-figure {
+  width: 100%;
+  margin: 0;
+}
 
-@media (max-width: 600px) {
+@media (hover: hover) {
+  .experience .ingredient-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(48,59,48,.12);
+  }
+}
+
+/* Polished mobile ingredient cards */
+
+@media (max-width: 768px) {
+
+  .experience .ingredient-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
 
   .experience .ingredient-card {
-    padding: 10px;
+    padding: 12px !important;
+    border-radius: 14px;
   }
 
   .experience .ingredient-card img {
-    height: 90px;
+    height: 95px !important;
+    margin-bottom: 8px;
+  }
+
+  .experience .ingredient-card p {
+    font-size: .85rem;
+    line-height: 1.4;
+  }
+}
+/* GT08 - Mobile glossary scrolling correction */
+
+@media screen and (max-width: 768px) {
+
+  .glossary-dialog {
+    box-sizing: border-box !important;
+    width: 94vw !important;
+    max-width: 94vw !important;
+    max-height: 85vh !important;
+    overflow-y: auto !important;
+  }
+
+  .glossary-table-wrapper {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: visible;
+    touch-action: pan-x pan-y !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .glossary-dialog table {
+    width: max-content !important;
+    min-width: 540px !important;
+    max-width: none !important;
+    table-layout: auto !important;
+  }
+
+  .glossary-dialog th,
+  .glossary-dialog td {
+    min-width: 120px;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
   }
 
 }
+/* =========================================
+   MOBILE MULTILINGUAL GLOSSARY CARDS
+   ========================================= */
 
+.mobile-glossary-cards {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  .glossary-dialog {
+    width: 94vw !important;
+    max-width: 94vw !important;
+    max-height: 85dvh !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    box-sizing: border-box;
+  }
+
+  .mobile-glossary-cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+  }
+
+  .mobile-glossary-card {
+    background: #F5EFE3;
+    border-radius: 12px;
+    padding: 16px;
+    min-width: 0;
+  }
+
+  .mobile-glossary-term {
+    color: #B66A4E;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .mobile-glossary-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1.4fr);
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid #D9D0C0;
+    align-items: start;
+  }
+
+  .mobile-glossary-language {
+    color: #43543C;
+    font-size: 0.85rem;
+  }
+
+  .mobile-glossary-translation {
+    color: #303B30;
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .glossary-dialog .mobile-converted-table {
+    display: none !important;
+  }
+}
