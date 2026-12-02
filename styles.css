@@ -340,3 +340,433 @@ a {
   }
 
 }
+
+/* Final cookbook cover title */
+
+.cover-overlay {
+  padding: 25px;
+  text-align: center;
+}
+
+.cover-overlay h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: 2px;
+  line-height: 1.15;
+  max-width: 90%;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .cover-overlay h1 {
+    font-size: clamp(1.8rem, 6vw, 3rem);
+    letter-spacing: 1px;
+  }
+}
+
+/* Final homepage cover refinement */
+
+body:has(.visual-cover) #title-block-header {
+  display: none !important;
+}
+
+.cover-overlay {
+  background: linear-gradient(
+    rgba(20, 30, 20, 0.40),
+    rgba(20, 30, 20, 0.70)
+  );
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.cover-overlay h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  letter-spacing: 1px;
+  margin: 15px 0;
+  color: white !important;
+}
+
+.cover-overlay p,
+.cover-overlay h2,
+.cover-overlay h3,
+.cover-overlay span,
+.cover-overlay div {
+  color: white !important;
+  text-shadow: 0 2px 6px #00000080;
+}
+
+.cover-overlay p {
+  max-width: 800px;
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+.cover-overlay .cover-button {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .cover-overlay h1 {
+    font-size: clamp(1.8rem, 6vw, 3rem);
+  }
+
+  .cover-overlay p {
+    font-size: 0.9rem;
+  }
+
+  .cover-overlay {
+    padding: 20px;
+  }
+}
+
+
+/* GT08 Authors Page */
+
+.authors-section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.authors-eyebrow {
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  color: #43543C;
+}
+
+.authors-heading {
+  text-align: center;
+  color: #43543C;
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+}
+
+.authors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.author-card {
+  background: #FFFCF5;
+  border: 1px solid #DED8CA;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 14px rgba(48, 59, 48, 0.05);
+}
+
+.author-card h3 {
+  color: #43543C;
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+  border: none;
+}
+
+.author-institution {
+  color: #555B50;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.author-group {
+  color: #B66A4E;
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+@media (max-width: 850px) {
+  .authors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .authors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .authors-heading {
+    font-size: 2rem;
+  }
+
+  .authors-section {
+    padding: 10px;
+  }
+}
+
+
+/* GT08 Central Glossary */
+
+.central-glossary {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.glossary-languages {
+  text-align: center;
+  color: #43543C;
+  margin-bottom: 30px;
+}
+
+.glossary-controls {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.glossary-controls input,
+.glossary-controls select {
+  flex: 1;
+  min-width: 220px;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #43543C;
+  border-radius: 12px;
+  background: #FFFCF5;
+  color: #303B30;
+}
+
+.central-glossary-section {
+  margin-bottom: 35px;
+}
+
+.central-glossary-section h2 {
+  color: #43543C;
+  font-size: 1.6rem;
+}
+
+.central-glossary-table {
+  overflow-x: auto;
+  background: #FFFCF5;
+  border: 1px solid #DED8CA;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.central-glossary-table table {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.central-glossary-table th {
+  background: #43543C;
+  color: white;
+  padding: 12px;
+}
+
+.central-glossary-table td {
+  padding: 12px;
+  vertical-align: top;
+}
+
+#glossary-result-count {
+  color: #43543C;
+  font-size: 0.9rem;
+}
+
+.central-glossary [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .central-glossary {
+    padding: 8px;
+  }
+
+  .glossary-controls {
+    flex-direction: column;
+  }
+
+  .glossary-controls input,
+  .glossary-controls select {
+    min-width: 0;
+  }
+
+  .central-glossary-table {
+    padding: 8px;
+  }
+}
+
+
+/* GT08 Introduction Glossaries */
+
+.intro-glossary {
+  background: #FFFCF5;
+  border: 1px solid #DED8CA;
+  border-radius: 12px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.intro-glossary summary {
+  padding: 18px;
+  color: #43543C;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.intro-glossary summary:hover {
+  background: #E8EBDD;
+}
+
+.intro-glossary[open] summary {
+  background: #43543C;
+  color: #FFFFFF;
+}
+
+.intro-glossary .central-glossary-table {
+  margin: 12px;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .intro-glossary summary {
+    font-size: 0.9rem;
+    padding: 14px;
+  }
+}
+
+/* GT08 - Editorial page backgrounds */
+
+body:has(.editorial-vocabulary),
+body:has(.central-glossary),
+body:has(.authors-section) {
+  background-color: var(--cream);
+}
+
+body:has(.editorial-vocabulary) #quarto-content,
+body:has(.central-glossary) #quarto-content,
+body:has(.authors-section) #quarto-content {
+  background-color: transparent;
+}
+
+body:has(.editorial-vocabulary) #quarto-sidebar,
+body:has(.editorial-vocabulary) #quarto-margin-sidebar,
+body:has(.editorial-vocabulary) .sidebar,
+body:has(.editorial-vocabulary) main.content {
+  background-color: transparent !important;
+}
+
+body:has(.editorial-vocabulary) #TOC {
+  background-color: transparent;
+}
+
+/* GT08 - Central glossary mobile scrolling */
+
+@media (max-width: 768px) {
+
+  .central-glossary,
+  .central-glossary-section {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .central-glossary-table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: auto !important;
+    touch-action: pan-x pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .central-glossary-table table {
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+  }
+
+  .central-glossary-table td,
+  .central-glossary-table th {
+    min-width: 100px;
+    max-width: 180px;
+    white-space: normal;
+  }
+
+}
+
+/* GT08 - Central glossary mobile cards */
+
+@media (max-width: 768px) {
+
+  .central-glossary-table {
+    overflow-x: visible !important;
+    padding: 0 !important;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+
+  .central-glossary table.central-mobile-ready,
+  .central-glossary .central-mobile-ready tbody {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    background: transparent;
+  }
+
+  .central-glossary .central-mobile-ready thead,
+  .central-glossary .central-language-header {
+    display: none !important;
+  }
+
+  .central-glossary .central-mobile-ready tbody tr {
+    display: block;
+    background: #FFFCF5;
+    border: 1px solid #DDD4C4;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(48,59,48,.05);
+  }
+
+  .central-glossary .central-mobile-ready td,
+  .central-glossary .central-mobile-ready tbody th {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    padding: 8px 0;
+    border: none;
+    border-bottom: 1px solid #E4DCCD;
+    background: transparent !important;
+    color: #303B30 !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  .central-glossary .central-mobile-ready [data-language]::before {
+    content: attr(data-language);
+    display: block;
+    color: #43543C;
+    font-size: .75rem;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  .central-glossary .central-mobile-ready td:first-child {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #43543C !important;
+  }
+
+  .central-glossary .central-mobile-ready td:last-child {
+    border-bottom: none;
+  }
+
+  .central-glossary [hidden] {
+    display: none !important;
+  }
+
+}

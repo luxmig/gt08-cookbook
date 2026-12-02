@@ -131,6 +131,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+
 /* GT08 — Generate interactive glossary windows */
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -169,7 +170,7 @@ document.addEventListener("DOMContentLoaded", function () {
     closeButton.type = "button";
     closeButton.className = "glossary-close";
     closeButton.textContent = "✕";
-    closeButton.setAttribute("aria-label", "Close");
+    closeButton.setAttribute("aria-label", "Chiudi");
 
     /* Position the glossary button */
 

@@ -259,7 +259,7 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
 .experience .ingredient-grid {
   display: grid;
   grid-template-columns: repeat(
-    auto-fit, minmax(155px, 1fr)
+    auto-fit, minmax(min(155px, 100%), 1fr)
   );
   gap: 18px;
   align-items: stretch;
@@ -285,10 +285,10 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
 .experience .ingredient-card img {
   display: block;
   width: 100% !important;
-  height: 125px !important;
+  height: 150px !important;
   object-fit: contain;
   margin: 0 auto 12px;
-  mix-blend-mode: multiply;
+  mix-blend-mode: normal;
 }
 
 .experience .ingredient-card p {
@@ -327,7 +327,7 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
   }
 
   .experience .ingredient-card img {
-    height: 95px !important;
+    height: 110px !important;
     margin-bottom: 8px;
   }
 
@@ -439,4 +439,76 @@ body:has(.experience) main.content { width:min(94%, 1450px); max-width:none; mar
   .glossary-dialog .mobile-converted-table {
     display: none !important;
   }
+}
+
+/* GT08 - Responsive recipe cover titles */
+
+.experience .immersive-cover-title h1 {
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  line-height: 1.25;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  text-wrap: balance;
+  margin: 0;
+}
+
+
+/* GT08 - Bottom recipe navigation */
+
+.experience .recipe-navigation {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 15px;
+  padding: 22px 0;
+  margin-top: 30px;
+  border-top: 1px solid #DDD4C4;
+}
+
+.experience .recipe-navigation > :first-child {
+  text-align: left;
+}
+
+.experience .recipe-navigation > :nth-child(2) {
+  text-align: center;
+}
+
+.experience .recipe-navigation > :last-child {
+  text-align: right;
+}
+
+.experience .recipe-navigation a {
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.experience .recipe-navigation a:hover {
+  color: var(--olive);
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .experience .recipe-navigation {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .experience .recipe-navigation > * {
+    text-align: center !important;
+  }
+
+  .experience .recipe-navigation > span[aria-hidden='true'] {
+    display: none;
+  }
+}
+
+/* GT08 - Source link wrapping */
+
+.experience .recipe-panel a {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: normal;
 }
