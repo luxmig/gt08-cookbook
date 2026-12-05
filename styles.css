@@ -770,3 +770,116 @@ body:has(.editorial-vocabulary) #TOC {
   }
 
 }
+
+/* GT08 - Editorial mobile glossary cards */
+
+@media (max-width: 768px) {
+
+  .intro-glossary {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .intro-glossary .central-glossary-table {
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    margin: 12px;
+    padding: 0 !important;
+    overflow-x: visible !important;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+
+  .intro-glossary table.editorial-mobile-ready,
+  .intro-glossary .editorial-mobile-ready tbody {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    background: transparent;
+    box-sizing: border-box;
+  }
+
+  .intro-glossary .editorial-mobile-ready colgroup,
+  .intro-glossary .editorial-mobile-ready thead,
+  .intro-glossary .editorial-language-header {
+    display: none !important;
+  }
+
+  .intro-glossary .editorial-mobile-ready tbody tr {
+    display: block;
+    background: #FFFCF5;
+    border: 1px solid #DDD4C4;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 10px rgba(48,59,48,.05);
+  }
+
+  .intro-glossary .editorial-mobile-ready td,
+  .intro-glossary .editorial-mobile-ready tbody th {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    padding: 8px 0;
+    border: none;
+    border-bottom: 1px solid #E4DCCD;
+    background: transparent !important;
+    color: #303B30 !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  .intro-glossary [data-language]::before {
+    content: attr(data-language);
+    display: block;
+    color: #43543C;
+    font-size: .75rem;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  .intro-glossary .editorial-mobile-ready td:first-child {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #43543C !important;
+  }
+
+  .intro-glossary .editorial-mobile-ready td:last-child {
+    border-bottom: none;
+  }
+
+}
+
+/* GT08 - Navbar icon contrast */
+
+#quarto-header .navbar-toggler {
+  color: #FFFFFF !important;
+  border-color: rgba(255,255,255,.45);
+}
+
+#quarto-header .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23FFFFFF' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+}
+
+#quarto-header #quarto-search {
+  color: #FFFFFF !important;
+}
+
+#quarto-header #quarto-search .aa-DetachedSearchButton,
+#quarto-header #quarto-search .aa-DetachedSearchButtonIcon,
+#quarto-header #quarto-search .aa-SubmitButton {
+  color: #FFFFFF !important;
+}
+
+#quarto-header #quarto-search svg {
+  color: #FFFFFF !important;
+  fill: currentColor !important;
+}

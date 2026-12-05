@@ -231,7 +231,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="presentation" class="recipe-panel" hidden="hidden">
 <section id="presentazione" class="level2">
 <h2 class="anchored" data-anchor-id="presentazione">Presentazione</h2>
-<p><a href="../images/word/image18.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../images/word/image18.jpg" style="width:6.26772in;height:4.18056in"></a></p>
+<div class="recipe-photo-group">
+<p><a href="../images/word/image18.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../images/word/image18.jpg" class="img-fluid"></a></p>
+</div>
 <p>Il <strong>tiramisù</strong> è uno dei dolci al cucchiaio più celebri e amati della tradizione italiana, cremoso e irresistibile, preparato con savoiardi inzuppati nel caffè, una morbida crema al mascarpone e una spolverata di cacao amaro. Le sue origini sono contese tra il Veneto e il Friuli-Venezia Giulia, e il nome deriva dall'espressione dialettale <em>"tirame sù"</em>, letteralmente "tirami su", per il suo effetto energizzante.</p>
 </section>
 </div>
@@ -2288,6 +2290,62 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 });
+
+
+
+// GT08 Editorial mobile glossaries
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+
+  document.querySelectorAll(".intro-glossary table").forEach(table => {
+
+
+
+    const header = table.tHead?.rows[0] || table.rows[0];
+
+    if (!header) return;
+
+
+
+    const languages = Array.from(header.cells)
+
+      .map(cell => cell.textContent.trim());
+
+
+
+    header.classList.add("editorial-language-header");
+
+
+
+    Array.from(table.rows).forEach(row => {
+
+      if (row === header) return;
+
+
+
+      Array.from(row.cells).forEach((cell, index) => {
+
+        cell.setAttribute("data-language", languages[index] || "");
+
+      });
+
+    });
+
+
+
+    table.classList.add("editorial-mobile-ready");
+
+
+
+  });
+
+
+
+});
+
+
 
 </script>
 

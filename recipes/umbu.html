@@ -2143,6 +2143,62 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+
+
+// GT08 Editorial mobile glossaries
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+
+  document.querySelectorAll(".intro-glossary table").forEach(table => {
+
+
+
+    const header = table.tHead?.rows[0] || table.rows[0];
+
+    if (!header) return;
+
+
+
+    const languages = Array.from(header.cells)
+
+      .map(cell => cell.textContent.trim());
+
+
+
+    header.classList.add("editorial-language-header");
+
+
+
+    Array.from(table.rows).forEach(row => {
+
+      if (row === header) return;
+
+
+
+      Array.from(row.cells).forEach((cell, index) => {
+
+        cell.setAttribute("data-language", languages[index] || "");
+
+      });
+
+    });
+
+
+
+    table.classList.add("editorial-mobile-ready");
+
+
+
+  });
+
+
+
+});
+
+
+
 </script>
 
 <script id="quarto-html-after-body" type="application/javascript">

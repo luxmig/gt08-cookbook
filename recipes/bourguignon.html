@@ -313,7 +313,10 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="préparation">Préparation</h2>
 <ol type="1">
 <li><p>Coupez le tofu fumé en cubes et faites-le dorer 5 minutes dans une cocotte avec 1 cuillère d’huile. Réservez.</p></li>
-<li><p>Dans la même cocotte, faites <mark>revenir</mark> l’oignon émincé, l’ail haché, les carottes en rondelles et les champignons <mark>émincés</mark> pendant 10 minutes.<img src="../images/word/image79.jpg" style="width:3.13021in;height:3.13021in"></p></li>
+<li><p>Dans la même cocotte, faites <mark>revenir</mark> l’oignon émincé, l’ail haché, les carottes en rondelles et les champignons <mark>émincés</mark> pendant 10 minutes.</p>
+<div class="recipe-photo-group">
+<p><a href="../images/word/image79.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="../images/word/image79.jpg" class="img-fluid"></a></p>
+</div></li>
 <li><p>Remettez le tofu, ajoutez la farine et mélangez bien pour enrober tous les ingrédients.</p></li>
 <li><p>Versez le vin rouge et le bouillon de légumes. Ajoutez le concentré de tomates, le laurier, le thym, sel et poivre.</p></li>
 <li><p>Portez à <mark>ébullition</mark>, puis baissez le feu et laissez mijoter à couvert pendant 1 heure à feu doux. Remuez de temps en temps.</p></li>
@@ -330,7 +333,10 @@ ul.task-list li input[type="checkbox"] {
 <section id="climat-et-santé" class="level2">
 <h2 class="anchored" data-anchor-id="climat-et-santé">Climat et santé</h2>
 <p><strong>Les conclusions de l’OMS sur la consommation de viande.</strong></p>
-<p>Selon la note d’information du 10 juillet 2023 de l’OMS (<mark>Organisation Mondiale de la Santé</mark>), les pays les plus riches consomment plus de viande rouge que les pays pauvres, à un point excessif. Parmi les conséquences : un risque accru de diabète, de maladies cardio-vasculaires et de certains cancers.<img src="../images/word/image56.jpg" style="width:2.56771in;height:2.56771in"></p>
+<p>Selon la note d’information du 10 juillet 2023 de l’OMS (<mark>Organisation Mondiale de la Santé</mark>), les pays les plus riches consomment plus de viande rouge que les pays pauvres, à un point excessif. Parmi les conséquences : un risque accru de diabète, de maladies cardio-vasculaires et de certains cancers.</p>
+<div class="recipe-photo-group">
+<p><a href="../images/word/image56.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="../images/word/image56.jpg" class="img-fluid"></a></p>
+</div>
 <p>La production de viande et de lait contribue à <mark>55 % des émissions de gaz à effet de serre (GES) de l’agriculture mondiale. De plus, la déforestation entraînée par l'élevage de ruminants impacte 30% de la biodiversité de la faune et flore mondiale.</mark></p>
 <p><mark>L’élevage intensif et industrialisé, c’est-à-dire les conditions de production de la majorité des produits animaux de nos supermarchés, présente également un risque biologique. L’abus de traitements antibiotiques pour pallier les mauvaises conditions d’élevage des animaux entraîne une résistance aux antimicrobiens, et un risque accru de transmission de maladie entre homme et animal (zoonoses).</mark></p>
 <p><mark>D’ici à 2050, la production de viande rouge est estimée à augmenter de 50%, alors même que la consommation se stabilise dans les pays aux revenus importants.</mark></p>
@@ -2193,6 +2199,62 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 });
+
+
+
+// GT08 Editorial mobile glossaries
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+
+  document.querySelectorAll(".intro-glossary table").forEach(table => {
+
+
+
+    const header = table.tHead?.rows[0] || table.rows[0];
+
+    if (!header) return;
+
+
+
+    const languages = Array.from(header.cells)
+
+      .map(cell => cell.textContent.trim());
+
+
+
+    header.classList.add("editorial-language-header");
+
+
+
+    Array.from(table.rows).forEach(row => {
+
+      if (row === header) return;
+
+
+
+      Array.from(row.cells).forEach((cell, index) => {
+
+        cell.setAttribute("data-language", languages[index] || "");
+
+      });
+
+    });
+
+
+
+    table.classList.add("editorial-mobile-ready");
+
+
+
+  });
+
+
+
+});
+
+
 
 </script>
 
